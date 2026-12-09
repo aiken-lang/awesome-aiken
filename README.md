@@ -24,6 +24,7 @@
 #### Infrastructure
 
 - [aiken-lang/setup-aiken](https://github.com/aiken-lang/setup-aiken) - A GitHub action for installing and using Aiken in Github Workflows
+- [Ennyw/aiken-budget-diff](https://github.com/Ennyw/aiken-budget-diff) - A GitHub action that comments on pull requests with how each test's mem and CPU cost changed
 
 #### Standard library & extras 
 
