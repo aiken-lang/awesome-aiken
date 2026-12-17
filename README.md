@@ -101,6 +101,7 @@
 - [Gimbalabs Aiken Essentials Module](https://plutuspbl.io/modules/303/slts) - Learn Aiken from scratch and develop your skills with hands-on exercises and mini-projects.
 - [Common Design Pattens](https://github.com/Anastasia-Labs/aiken-design-patterns) - A collection of tried and tested modules and functions for implementing common design patterns.
 - [CIP 102 Reference Implementation](https://github.com/SamDelaney/CIP_102_Reference) - Official examples for implementing CIP-102 based royalties, made by the CIP's author.
+- [C2VN - Aiken Course 2026](https://github.com/cardano2vn/Aiken-Course-2026) - Open-source collection of 12 complete Cardano dApp templates (Secret Number, Vesting, Swap, Membership NFT, Multisig Treasury, Marketplace, Betting, P2P Lending, CDP Stablecoin, Crowdfund, Auction, CIP-68 Minting) built with Aiken, MeshJS, and Next.js
 
 ## Books
 
@@ -109,6 +110,7 @@
 ## Courses
 
 - [Aiken - eUTxO smart contracts on Cardano](https://cardanofoundation.org/academy/course/aiken-eutxo-smart-contracts-cardano) - A 4-hour video course about Aiken, self-paced, on-demand and free. Created by the Cardano Academy
+- [Building with Aiken (Vietnamese)](https://lms.cardano2vn.io/courses/building-with-aiken-lap-trinh-dapp-cardano-thuc-chien/) - A free, self-paced, project-based learning course (~12 hours, 37 videos) covering 12 full-stack Cardano dApps using Aiken and MeshJS. Created by Cardano2VN
 
 ## Videos
 
